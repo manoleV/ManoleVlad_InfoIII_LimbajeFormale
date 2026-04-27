@@ -1,0 +1,1 @@
+# LimbajeFormale_2026_ManoleV
